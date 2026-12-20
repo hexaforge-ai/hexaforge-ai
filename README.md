@@ -2,12 +2,18 @@
 
 **Zero-VRAM Local-First AI · Open-Core Python & Automation Tools**
 
-Building practical, zero-subscription software for **freelancers, creators, and small agencies** — offline-first, human-gated (*"drafts, not sends"*), and zero GPU overhead.
+Building practical, zero-subscription software for **developers, freelancers, creators, and small agencies** — offline-first, human-gated (*"drafts, not sends"*), and zero GPU overhead.
 
-## Shipped Open-Core Tools
+<p align="left">
+  <a href="https://buymeacoffee.com/hexaforge"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-FFDD00?logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee"></a>
+  <a href="https://x.com/hexaforge_ai"><img src="https://img.shields.io/badge/X-@hexaforge__ai-000000?logo=x&logoColor=white" alt="X"></a>
+</p>
+
+## Shipped Open-Source Tools
 
 | Tool | What It Solves | Stack | CI |
 | :--- | :--- | :--- | :---: |
+| **[free-llm-router](https://github.com/hexaforge-ai/free-llm-router)** | 100% Free OpenAI-compatible LLM API router — **zero API keys needed to start**, automatic `429` failover across official 2026 free tiers, dark Playground Web UI. | Python 3.10+ · stdlib (0 deps) | [![CI](https://github.com/hexaforge-ai/free-llm-router/actions/workflows/ci.yml/badge.svg)](https://github.com/hexaforge-ai/free-llm-router/actions) |
 | **[invoice-chaser](https://github.com/hexaforge-ai/invoice-chaser)** | Renames messy PDF invoices (`scan_final_2.pdf` → accountant-ready), tracks multi-currency overdue receivables in SQLite/CSV & drafts escalating EN/TR `.eml` follow-ups. | Python 3.10+ · `pdftotext` · SQLite | [![CI](https://github.com/hexaforge-ai/invoice-chaser/actions/workflows/ci.yml/badge.svg)](https://github.com/hexaforge-ai/invoice-chaser/actions) |
 | **[yt-retention-audit](https://github.com/hexaforge-ai/yt-retention-audit)** | Audits YouTube Shorts & long-form MP4s before upload: first-3s dead air onset, `cuts/min` pacing, A/V sync delta, `yuv420p` & `bt709/tv` checks. | Python 3.10+ · `ffmpeg` / `ffprobe` | [![CI](https://github.com/hexaforge-ai/yt-retention-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/hexaforge-ai/yt-retention-audit/actions) |
 
@@ -15,7 +21,8 @@ Building practical, zero-subscription software for **freelancers, creators, and 
 
 - **[ozkanerbatuhan/whisperkey#46](https://github.com/ozkanerbatuhan/whisperkey/pull/46)** — Fixed backslash-escaped ASCII punctuation handling in markdown read-aloud text (`reading.clean()`), with regression tests.
 
-## Connect
+## Support & Connect
 
+- **Buy Me a Coffee:** [buymeacoffee.com/hexaforge](https://buymeacoffee.com/hexaforge)
 - **X (Twitter):** [@hexaforge_ai](https://x.com/hexaforge_ai)
 - **Principles:** `0 MiB AI VRAM` · Local-first privacy · Human-in-the-loop safety
