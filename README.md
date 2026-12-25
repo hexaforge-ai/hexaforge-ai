@@ -13,6 +13,7 @@ Building practical, zero-dependency software for **developers, freelancers, crea
 
 | Tool | What It Solves | Stack | CI |
 | :--- | :--- | :--- | :---: |
+| **[inbox-doctor](https://github.com/hexaforge-ai/inbox-doctor)** | Gmail & enterprise email deliverability doctor — recursive **SPF 10-lookup**, **ASN.1 DKIM RSA bit-length**, DMARC/BIMI/MTA-STS, **RFC 8058** & **102 KB clip** `.eml` auto-fixer, **DMARC XML Shadow-IT** analyzer, and CI gate. | Python 3.10+ · stdlib (0 deps) | [![CI](https://github.com/hexaforge-ai/inbox-doctor/actions/workflows/ci.yml/badge.svg)](https://github.com/hexaforge-ai/inbox-doctor/actions) |
 | **[agent-gate](https://github.com/hexaforge-ai/agent-gate)** | Human-in-the-loop **firewall, approval queue & SHA-256 tamper-evident audit trail** for AI agents & MCP tools. | Python 3.10+ · stdlib (0 deps) | [![CI](https://github.com/hexaforge-ai/agent-gate/actions/workflows/ci.yml/badge.svg)](https://github.com/hexaforge-ai/agent-gate/actions) |
 | **[free-llm-router](https://github.com/hexaforge-ai/free-llm-router)** | 100% Free OpenAI-compatible LLM API router — **zero API keys needed to start**, automatic `429` failover across official 2026 free tiers, dark Playground Web UI. | Python 3.10+ · stdlib (0 deps) | [![CI](https://github.com/hexaforge-ai/free-llm-router/actions/workflows/ci.yml/badge.svg)](https://github.com/hexaforge-ai/free-llm-router/actions) |
 | **[invoice-chaser](https://github.com/hexaforge-ai/invoice-chaser)** | Renames messy PDF invoices (`scan_final_2.pdf` → accountant-ready), tracks multi-currency overdue receivables in SQLite/CSV & drafts escalating EN/TR `.eml` follow-ups. | Python 3.10+ · `pdftotext` · SQLite | [![CI](https://github.com/hexaforge-ai/invoice-chaser/actions/workflows/ci.yml/badge.svg)](https://github.com/hexaforge-ai/invoice-chaser/actions) |
@@ -20,6 +21,9 @@ Building practical, zero-dependency software for **developers, freelancers, crea
 
 ## Open-Source Contributions
 
+- **[b0gz1b/dove#234](https://github.com/b0gz1b/dove/pull/234)** *(open)* — Contribution addressing issue `#205` (`fuzz.py`).
+- **[thrapai/coban#19](https://github.com/thrapai/coban/pull/19)** *(open)* — Contribution addressing issue `#6` (`service.py`, `test_asks.py`).
+- **[Muhammad-Arslan-Ahmad/mac-linux-worker#33](https://github.com/Muhammad-Arslan-Ahmad/mac-linux-worker/pull/33)** *(open)* — Contribution addressing issue `#25` (`bin/rrun`).
 - **[LearningCircuit/local-deep-research#11524](https://github.com/LearningCircuit/local-deep-research/pull/11524)** *(open)* — Bounded SCOTUS docket caption extraction to avoid O(n²) scans on unclosed `<td>` cells (`#10170`).
 - **[ozkanerbatuhan/whisperkey#46](https://github.com/ozkanerbatuhan/whisperkey/pull/46)** *(merged)* — Fixed backslash-escaped ASCII punctuation handling in markdown read-aloud text (`reading.clean()`), with regression tests.
 
